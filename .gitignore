@@ -1,5 +1,13 @@
-venv/
-.env
 __pycache__/
-*.sqlite3
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+venv/
+.venv/
+.env
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 chroma_db/
